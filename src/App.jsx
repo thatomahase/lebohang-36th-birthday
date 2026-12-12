@@ -61,7 +61,7 @@ function App() {
           <p className="hero-copy">Thirty-six years of presence, passion, character and becoming.</p>
           <a className="discover" href="#tribute">DISCOVER THE TRIBUTE <ArrowDown size={16}/></a>
         </div>
-        <div className="hero-bottom"><span>13 DECEMBER · A LIFE WORTH CELEBRATING</span><span>01 / 36</span></div>
+        <div className="hero-bottom"><span>A LIFE WORTH CELEBRATING</span><span>01 / 36</span></div>
       </section>
 
       <section className="intro section-pad" id="tribute">
